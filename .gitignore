@@ -1,0 +1,11 @@
+# Ignore Environment Variables
+.env
+
+# Ignore Private Keys
+*.key
+*.pem
+
+# Ignore Virtual Environment (uv usually adds .venv, but good to be safe)
+.venv/
+__pycache__/
+.python-version
